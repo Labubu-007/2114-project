@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Frog Leap</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="hud">
+            <div class="score-container">
+                <span class="label">LEAPS</span>
+                <span id="score">0</span>
+            </div>
+        </div>
+
+        <div id="overlay" class="visible">
+            <div class="glass-card">
+                <h1 id="overlay-title">Zen Frog Leap</h1>
+                <p id="overlay-desc">Use Arrow Keys or WASD to jump across lotus leaves. Don't fall into the water!</p>
+                <button id="start-btn">Begin Journey</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
